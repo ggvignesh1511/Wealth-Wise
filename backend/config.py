@@ -19,16 +19,14 @@ class Config:
     SQLALCHEMY_DATABASE_URI = db_url
     SQLALCHEMY_TRACK_MODIFICATIONS = False
 
-    # Aiven requires SSL — this works for both Aiven and non-Aiven MySQL
+    # TiDB Cloud requires an encrypted (TLS) connection
     SQLALCHEMY_ENGINE_OPTIONS = {
         'pool_recycle': 280,
         'pool_pre_ping': True,
         'pool_size': 3,
         'max_overflow': 1,
         'connect_args': {
-            'ssl': {
-                'ssl_disabled': False
-            }
+            'ssl': {'ca': '/etc/ssl/certs/ca-certificates.crt'}
         }
     }
 
