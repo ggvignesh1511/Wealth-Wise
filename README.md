@@ -8,7 +8,7 @@
 
 | Feature | Description |
 |--------|-------------|
-| 🔐 Authentication | JWT-based secure login & registration with bcrypt hashing |
+| 🔐 Authentication | JWT-based secure login & registration with salted password hashing |
 | 💸 Transactions | Add, edit, delete income & expenses with categories |
 | 📊 Dashboard | Real-time analytics with 6-month trend charts |
 | 🎯 Budgets | Set per-category budgets with smart alert thresholds |
@@ -38,7 +38,7 @@
 - **Werkzeug** — Password hashing
 
 ### Database
-- **MySQL 8.0** — Relational database
+- - **TiDB Cloud Starter** — MySQL-compatible cloud database (MySQL 8.0 for local setup)
 - **PyMySQL** — Python MySQL driver
 - **SQLAlchemy** — ORM with auto-migration
 
