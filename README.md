@@ -38,7 +38,7 @@
 - **Werkzeug** — Password hashing
 
 ### Database
-- - **TiDB Cloud Starter** — MySQL-compatible cloud database (MySQL 8.0 for local setup)
+- **TiDB Cloud Starter** — MySQL-compatible cloud database (MySQL 8.0 for local setup)
 - **PyMySQL** — Python MySQL driver
 - **SQLAlchemy** — ORM with auto-migration
 
